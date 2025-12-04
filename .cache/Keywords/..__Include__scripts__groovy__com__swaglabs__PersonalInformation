@@ -1,0 +1,10 @@
+{
+  "keywordFileContentHash": "71366AC1B526C67786F848C8118BF46B",
+  "keywordClasses": [
+    {
+      "name": "com.swaglabs.PersonalInformation",
+      "keywordMethods": []
+    }
+  ],
+  "javadocParsed": false
+}
